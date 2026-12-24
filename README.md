@@ -12,4 +12,5 @@
 | peachmood_final_v4.mp4 | 36.8초 | 5.5MB |
 | flobin_inv_clip_15s.mp4 | 15.6초 | 4.3MB |
 
-다운로드: `videos/` 폴더의 원본 파일.
+다운로드: `https://raw.githubusercontent.com/sungeunstyle89-lab/inv-media/main/<파일명>`
+
